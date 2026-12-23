@@ -1,0 +1,3 @@
+[console_scripts]
+unlockd = unlockd.cli:main
+unlockd-gui = unlockd.gui:main

@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: unlockd
+Version: 0.1.0
+Summary: Deterministic device diagnostics and recovery CLI
+Requires-Python: >=3.10
+Provides-Extra: ocr
+Requires-Dist: pytesseract>=0.3.10; extra == "ocr"
+Requires-Dist: Pillow>=10.0; extra == "ocr"
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"

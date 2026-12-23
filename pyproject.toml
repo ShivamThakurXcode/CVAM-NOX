@@ -1,0 +1,30 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unlockd"
+version = "0.1.0"
+description = "Deterministic device diagnostics and recovery CLI"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+ocr = [
+    "pytesseract>=0.3.10",
+    "Pillow>=10.0"
+]
+dev = [
+    "pytest>=8.0"
+]
+
+[project.scripts]
+unlockd = "unlockd.cli:main"
+unlockd-gui = "unlockd.gui:main"
+
+[tool.setuptools.packages.find]
+where = [".."]
+include = ["unlockd", "unlockd.*"]
+exclude = ["tests", "docs", "scripts"]
+namespaces = false
